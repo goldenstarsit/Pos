@@ -1,5 +1,17 @@
 {
   "files": [],
-  "references": [],
+  "references": [
+    { "path": "./packages/config" },
+    { "path": "./packages/contracts" },
+    { "path": "./packages/core" },
+    { "path": "./packages/database" },
+    { "path": "./packages/errors" },
+    { "path": "./packages/events" },
+    { "path": "./packages/logger" },
+    { "path": "./packages/shared" },
+    { "path": "./packages/types" },
+    { "path": "./packages/utils" },
+    { "path": "./apps/desktop" }
+  ],
   "extends": "./tsconfig.base.json"
 }
