@@ -6,8 +6,15 @@
     "composite": true,
     "declaration": true,
     "declarationMap": true,
-    "noEmit": false
+    "noEmit": false,
+    "baseUrl": ".",
+    "paths": {
+      "@pos/config": ["../config/src/index.ts"]
+    }
   },
+  "references": [
+    { "path": "../config" }
+  ],
   "include": [
     "src"
   ]
